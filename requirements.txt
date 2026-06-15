@@ -1,0 +1,12 @@
+pyqt6
+pyqtgraph
+PyOpenGL
+PyOpenGL_accelerate
+numpy
+opencv-python
+pygcode
+trimesh
+numpy-stl
+pymunk
+numba
+ursina
